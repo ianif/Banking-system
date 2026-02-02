@@ -14,8 +14,10 @@ class PNB:
         if self.data["balance"] >= amount:
             self.data["balance"] -= amount
             print(f"💸 ₹{amount} withdrawn successfully.")
+            return True
         else:
             print("❌ Insufficient balance.")
+            return False
 
     def check_balance(self):
         print(f"💼 Your current balance is ₹{self.data['balance']}.")
