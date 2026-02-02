@@ -13,9 +13,11 @@ class SBI:
     def withdraw(self, amount):
         if self.data["balance"] >= amount:
             self.data["balance"] -= amount
-            return (f"💸 ₹{amount} withdrawn successfully.")
+            print(f"💸 ₹{amount} withdrawn successfully.")
+            return True
         else:
-            return ("❌ Insufficient balance.")
+            print("❌ Insufficient balance.")
+            return False
 
     def check_balance(self):
-        return (f"💼 Your current balance is ₹{self.data['balance']}.")
+        print(f"💼 Your current balance is ₹{self.data['balance']}.")
